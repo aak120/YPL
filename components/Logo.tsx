@@ -7,7 +7,7 @@ export function LogoMark({ className = "brand-mark" }: { className?: string }) {
       <rect x="0.75" y="0.75" width="38.5" height="38.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
       <path d="M0.75 27.5h38.5" stroke="currentColor" strokeWidth="1" opacity=".35" />
       <path d="M7 31L15.5 21.5L21.5 25.5L33 9" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" />
-      <circle cx="33" cy="9" r="2.6" fill="#2a6b6e" />
+      <circle cx="33" cy="9" r="2.6" fill="#b08a36" />
     </svg>
   );
 }

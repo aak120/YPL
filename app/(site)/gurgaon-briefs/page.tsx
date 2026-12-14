@@ -100,7 +100,7 @@ export default async function GurgaonBriefsPage() {
           <div>
             <p className="eyebrow">Potential topics</p>
             <h2 id="topics" className="h2 mt-2">Issues the series is set up to examine</h2>
-            <p className="muted mt-2">These are areas under consideration, not completed research. Have an issue we should look at? <Link href="/contact" style={{ color: "#9fd0cc" }}>Tell us.</Link></p>
+            <p className="muted mt-2">These are areas under consideration, not completed research. Have an issue we should look at? <Link href="/contact" style={{ color: "#e0c27f" }}>Tell us.</Link></p>
           </div>
           <ul className="topic-list" style={{ alignSelf: "start" }}>
             {gurgaonTopics.map((t, i) => (
