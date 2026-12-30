@@ -6,7 +6,7 @@ Read this first. It sums up what has been built, the rules the project follows, 
 The website for **Youth Policy Lab (YPL)**, a youth-led policy research initiative based in Gurugram, Haryana, India. It should look editorial and credible, like a think tank site.
 
 - **Repo:** https://github.com/aak120/YPL (branch `main`; public, with no secrets in it)
-- **Live:** https://ypl-one.vercel.app/ (Vercel project `ypl` in team `youth-policy-lab`; `ypl-h832` is an unused duplicate, which deploys automatically on every push to `main`)
+- **Live:** https://ypl-one.vercel.app/ (Vercel project `ypl`, team `youth-policy-lab`; deploys automatically on every push to `main`. `ypl-h832` is an unused duplicate the owner may delete.)
 - **Database and file storage:** Supabase. `supabase/schema.sql` has already been run on the owner's project.
 
 ## Hard rules (from the original brief; never break them)
