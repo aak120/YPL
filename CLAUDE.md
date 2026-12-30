@@ -6,7 +6,7 @@ Read this first. It sums up what has been built, the rules the project follows, 
 The website for **Youth Policy Lab (YPL)**, a youth-led policy research initiative based in Gurugram, Haryana, India. It should look editorial and credible, like a think tank site.
 
 - **Repo:** https://github.com/aak120/YPL (branch `main`; public, with no secrets in it)
-- **Live:** https://ypl-h832.vercel.app/ (Vercel, which deploys automatically on every push to `main`)
+- **Live:** https://ypl-one.vercel.app/ (Vercel project `ypl` in team `youth-policy-lab`; `ypl-h832` is an unused duplicate, which deploys automatically on every push to `main`)
 - **Database and file storage:** Supabase. `supabase/schema.sql` has already been run on the owner's project.
 
 ## Hard rules (from the original brief; never break them)
@@ -74,6 +74,7 @@ The website for **Youth Policy Lab (YPL)**, a youth-led policy research initiati
   - Storage: `SUPABASE_STORAGE_BUCKET` (default `publications`)
   - Email notifications: `RESEND_API_KEY`, `NOTIFY_FROM`, `NOTIFY_EMAIL`, `NOTIFY_SEND_CONFIRMATION`
   - Turnstile spam check: `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`
+  - Google Search Console: `GOOGLE_SITE_VERIFICATION` (the HTML-tag code; not secret)
 
 ## Status and next steps
 Already done:
@@ -83,7 +84,7 @@ Already done:
 - Palette and hero updated.
 
 Next, for the owner:
-1. Add `SITE_URL=https://ypl-h832.vercel.app` in Vercel, then redeploy.
+1. `SITE_URL` and `ADMIN_SESSION_SECRET` are set on `ypl`. The owner must add `ADMIN_PASSWORD` in Vercel (ypl → Settings → Environment Variables), then redeploy.
 2. Test: submit a team application, sign in at `/admin` (blank email + `ADMIN_PASSWORD`), check the application appears, then delete it.
 3. Optional:
    - Add `ANTHROPIC_API_KEY` to turn on the chatbot.
