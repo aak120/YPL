@@ -85,6 +85,7 @@ Already done:
 - Palette and hero updated.
 - Vercel project `ypl` has all required settings (including `ADMIN_PASSWORD`) and `GOOGLE_SITE_VERIFICATION`.
 - Google Search Console: `https://ypl-one.vercel.app` verified as a URL-prefix property.
+- Google Analytics 4 is on (`GA_MEASUREMENT_ID` set on `ypl`).
 
 Next, for the owner:
 1. Submit `sitemap.xml` in Search Console (Sitemaps).
