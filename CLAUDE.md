@@ -82,9 +82,11 @@ Already done:
 - Supabase schema has been run.
 - First Vercel deploy is live.
 - Palette and hero updated.
+- Vercel project `ypl` has all required settings (including `ADMIN_PASSWORD`) and `GOOGLE_SITE_VERIFICATION`.
+- Google Search Console: `https://ypl-one.vercel.app` verified as a URL-prefix property.
 
 Next, for the owner:
-1. `SITE_URL` and `ADMIN_SESSION_SECRET` are set on `ypl`. The owner must add `ADMIN_PASSWORD` in Vercel (ypl → Settings → Environment Variables), then redeploy.
+1. Submit `sitemap.xml` in Search Console (Sitemaps).
 2. Test: submit a team application, sign in at `/admin` (blank email + `ADMIN_PASSWORD`), check the application appears, then delete it.
 3. Optional:
    - Add `ANTHROPIC_API_KEY` to turn on the chatbot.
