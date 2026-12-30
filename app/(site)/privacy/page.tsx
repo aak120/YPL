@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { site } from "@/lib/site";
+import { gaMeasurementId } from "@/lib/analytics";
 
 export const metadata: Metadata = {
   title: "Privacy Notice",
@@ -10,13 +11,23 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
+  const analytics = Boolean(gaMeasurementId());
   return (
     <>
       <PageHero eyebrow="Privacy" title="Privacy notice" lede="A plain-language explanation of what we collect, why, and how we protect it." crumbs={[{ label: "Privacy" }]} />
       <section className="section">
         <div className="container narrow prose">
           <h2>Reading our research</h2>
-          <p>You do not need an account to read or download YPL publications. We do not use advertising or third-party tracking cookies. Our hosting provider may keep standard server logs (such as IP addresses) for security and reliability.</p>
+          <p>You do not need an account to read or download YPL publications. We do not use advertising cookies. Our hosting provider may keep standard server logs (such as IP addresses) for security and reliability.</p>
+          {analytics && (
+            <>
+              <h2>Website analytics</h2>
+              <p>
+                We use Google Analytics to understand, in aggregate, how people use this website — for example which pages are read most and roughly where visitors come from. It sets cookies in your browser and Google processes the data on our behalf. We have turned off Google Signals and advertising personalisation, and analytics never runs in our admin area or records what you type into our forms. You can block it with your browser&rsquo;s privacy settings or Google&rsquo;s{" "}
+                <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">opt-out add-on</a>.
+              </p>
+            </>
+          )}
 
           <h2>Applications and contact messages</h2>
           <p>When you apply to join YPL or send us a message, we collect only the information in the form — for example your name, email, age range, interests and written answers. We use it solely to review your application or respond to your message.</p>

@@ -75,6 +75,7 @@ The website for **Youth Policy Lab (YPL)**, a youth-led policy research initiati
   - Email notifications: `RESEND_API_KEY`, `NOTIFY_FROM`, `NOTIFY_EMAIL`, `NOTIFY_SEND_CONFIRMATION`
   - Turnstile spam check: `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`
   - Google Search Console: `GOOGLE_SITE_VERIFICATION` (the HTML-tag code; not secret)
+  - Google Analytics 4: `GA_MEASUREMENT_ID` (e.g. `G-ABC123XYZ`; not secret). Loads on public pages only, never `/admin`; the privacy page shows an analytics section only when it is set.
 
 ## Status and next steps
 Already done:
